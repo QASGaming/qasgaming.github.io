@@ -1,0 +1,14 @@
+# app-ads.txt for QAS Gaming's games: tells advertisers which ad networks may sell
+# the games' ad space. Without it, many advertisers pay less or don't bid at all.
+# It must be at the very root of the website set as "Website" on each game's store listing:
+# https://qasgaming.github.io/app-ads.txt (see Tools/Ads/SETUP.md, part G).
+# One file covers every game: a new game only adds lines for networks not listed yet.
+# Lines starting with # are notes and are ignored.
+
+ownerdomain=qasgaming.github.io
+
+# Google AdMob: the AdMob account's publisher ID, the same for every game (AdMob, Settings, Account information, Publisher ID).
+google.com, pub-3359198468220005, DIRECT, f08c47fec0942fa0
+
+# Unity LevelPlay (ironSource Ads, Unity Ads and the networks it mediates):
+# paste below the full list the LevelPlay website gives (Tools/Ads/SETUP.md, part G).
